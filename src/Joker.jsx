@@ -9,7 +9,6 @@ export default function Joker(){
         let response=await fetch(URL);
         let jsonResponse= await response.json();
         setJoke({setup:jsonResponse.setup, punchline:jsonResponse.punchline});
-       
     };
 
     useEffect(()=>{
